@@ -1,0 +1,5 @@
+experiment_id,stage,hypothesis,proposed_change,primary_metric,guardrail,planning_window,status
+EXP-01,Entry,Reducing entry interruption may improve menu discovery,Compact dismissible app prompt and easier location discovery,Landing-to-menu rate,Web-to-app migration and bounce,To be powered using real baseline data,Proposed only
+EXP-02,Campaign landing,Campaign continuity may improve relevant engagement,Match landing content to campaign context,Offer click-through and menu-view rate,Bounce and order quality,To be powered using real baseline data,Proposed only
+EXP-03,Cart,Earlier price transparency may improve checkout progression,Show item subtotal fees discounts and payable total,Cart-to-checkout rate,Contribution margin per order,To be powered using real baseline data,Proposed only
+EXP-04,Checkout,Simpler payment handoff may improve payment completion,Test clearer UPI payment handoff,Payment success rate,Payment failures and refunds,To be powered using real baseline data,Proposed only
