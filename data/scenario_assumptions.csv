@@ -1,0 +1,9 @@
+metric,value,unit,status,notes
+monthly_mobile_web_sessions,11240000,sessions/month,illustrative_assumption,Scenario input only; not verified Swiggy traffic
+baseline_conversion_rate,2.10,percent,illustrative_assumption,Scenario input only
+target_conversion_rate,2.90,percent,scenario_target,Editable scenario target; not an achieved result
+absolute_conversion_change,0.80,percentage_points,calculated,Target minus baseline
+relative_conversion_lift,38.0952,percent,calculated,Relative change from 2.10 percent baseline
+incremental_orders,89920,orders/month,calculated,Sessions multiplied by absolute CVR change
+assumed_average_order_value,340,INR/order,illustrative_assumption,Scenario input only
+incremental_gmv,30572800,INR/month,calculated,Incremental orders multiplied by assumed AOV; not profit
