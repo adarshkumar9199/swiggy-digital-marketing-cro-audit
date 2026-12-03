@@ -36,7 +36,7 @@ The friction matrix is a heuristic hypothesis, not a verified teardown of Swiggy
 | File | Purpose |
 |---|---|
 | index.html | Responsive interactive dashboard with funnel visualisation, friction matrix and CVR/order/GMV scenario slider |
-| BUSINESS_READOUT.md | Executive interpretation, prioritised hypotheses, experiment plan, measurement and interview explanation |
+| BUSINESS_READOUT.md | Executive interpretation, prioritised hypotheses, experiment plan, measurement and interview explanation |\n| data/scenario_assumptions.csv | Editable assumptions and calculated scenario outputs, clearly labelled by status |\n| data/experiment_plan.csv | Structured experiment hypotheses, primary metrics and guardrails |
 
 ## Tools and methods
 
